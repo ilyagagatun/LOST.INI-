@@ -1,0 +1,18 @@
+/* Cakra — шрифт русских заголовков и стикеров */
+@font-face {
+  font-family: "Cakra";
+  src: url("../fonts/Cakra.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ArcadeClassic — пиксельный шрифт английских надписей.
+   В нём нет знаков «_» и «-», их автоматически берёт Cakra (см. --font-pixel). */
+@font-face {
+  font-family: "Arcade Classic";
+  src: url("../fonts/ArcadeClassic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
